@@ -2063,3 +2063,205 @@ footer { border-top:1px solid #3b4048; }
 @media(max-width:900px){.hero-code-showcase .hero-container{grid-template-columns:1fr !important;gap:6px !important}.hero-code-showcase .hero-text{text-align:center}.hero-code-showcase .hero-rule{margin:18px auto}.hero-code-showcase .hero-description{margin-left:auto;margin-right:auto}.hero-code-showcase .hero-buttons{justify-content:center}.hero-code-showcase .hero-art.code-laptop-art{min-height:390px !important;width:min(100%,680px);margin:0 auto;padding:20px 0 42px}.laptop-device{width:92%}.hero-code-showcase .hero-note{max-width:520px;margin:22px auto 0}}
 @media(max-width:600px){.hero-code-showcase .hero-container{padding:40px 0 42px !important}.hero-code-showcase .hero-name{font-size:clamp(46px,13vw,66px)}.hero-code-showcase .hero-art.code-laptop-art{min-height:280px !important;padding:15px 0 34px}.laptop-device{width:96%}.laptop-screen{border-width:5px;border-bottom-width:7px;border-radius:9px 9px 4px 4px}.editor-topbar{height:25px;padding:0 7px;gap:6px;font-size:7px}.editor-dots{gap:3px}.editor-dots i{width:5px;height:5px}.editor-workspace{height:calc(100% - 25px)}.editor-activity{width:23px;gap:12px;padding-top:11px;font-size:10px}.editor-tabs{height:24px}.editor-tabs span{padding:7px 6px;font-size:7px}.code-window{padding:8px 8px 4px;font-size:7px;line-height:1.85}.code-track .indent{padding-left:12px}.editor-status{height:16px;padding:3px 5px;font-size:6px}.laptop-base{height:9px}.floating-code-chip{width:34px;height:34px;border-radius:9px;font-size:13px}.laptop-caption{font-size:7px;letter-spacing:1px;bottom:0}.chip-one{left:-1%;top:5%}.chip-two{right:-1%;top:10%}.chip-three{left:-2%;bottom:20%}}
 @media(prefers-reduced-motion:reduce){.laptop-device,.laptop-glow,.floating-code-chip,.code-track,.cursor-block,.caption-pulse{animation:none !important}}
+
+/* ===== COLOMONATI FINAL FIT & PROJECT READING REFINEMENT ===== */
+*, *::before, *::after { box-sizing: border-box; }
+html, body { max-width: 100%; overflow-x: clip; }
+img, svg, video { max-width: 100%; }
+
+/* Keep the hero text and laptop neatly inside every viewport. */
+.hero-code-showcase { overflow: hidden; }
+.hero-code-showcase .hero-container {
+  width: min(1160px, calc(100% - 48px)) !important;
+  max-width: 1160px;
+  margin-inline: auto;
+  grid-template-columns: minmax(0, .92fr) minmax(0, 1.08fr) !important;
+  gap: clamp(18px, 2.6vw, 34px) !important;
+  padding-block: clamp(42px, 6vw, 72px) !important;
+}
+.hero-code-showcase .hero-text,
+.hero-code-showcase .hero-art,
+.hero-code-showcase .laptop-device,
+.hero-code-showcase .editor-main { min-width: 0; }
+.hero-code-showcase .hero-name {
+  max-width: 100%;
+  font-size: clamp(42px, 5.2vw, 70px) !important;
+  line-height: .98 !important;
+  letter-spacing: clamp(-2.5px, -.18vw, -1px) !important;
+  overflow-wrap: anywhere;
+}
+.hero-code-showcase .hero-text h2 {
+  max-width: 100%;
+  font-size: clamp(16px, 1.65vw, 21px) !important;
+  line-height: 1.3 !important;
+  overflow-wrap: break-word;
+}
+.hero-code-showcase .hero-description {
+  max-width: 500px !important;
+  font-size: clamp(14px, 1.25vw, 16px) !important;
+  line-height: 1.55 !important;
+  margin-bottom: 20px !important;
+  overflow-wrap: break-word;
+}
+.hero-code-showcase .hero-note {
+  max-width: 100%;
+  font-size: clamp(11px, 1vw, 13px);
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+.hero-code-showcase .hero-buttons { gap: 10px; }
+.hero-code-showcase .hero-buttons .btn {
+  min-height: 44px;
+  padding: 11px 17px;
+  font-size: 13px;
+  white-space: normal;
+}
+.hero-code-showcase .hero-art.code-laptop-art {
+  width: 100%;
+  min-width: 0;
+  min-height: 0 !important;
+  padding: 24px 0 38px;
+}
+.hero-code-showcase .laptop-device { width: min(100%, 610px); }
+.hero-code-showcase .code-window { min-width: 0; }
+.hero-code-showcase .code-track p { max-width: 100%; }
+
+/* Project cards: compact, readable, one after another down the page. */
+.projects { padding-inline: 0; }
+.projects .section-heading {
+  width: min(1100px, calc(100% - 40px));
+  margin-inline: auto;
+  padding-bottom: 22px;
+}
+.projects .project-card {
+  width: min(1100px, calc(100% - 40px));
+  max-width: 1100px;
+  margin: 0 auto 24px !important;
+  padding: clamp(16px, 2.2vw, 26px) !important;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) !important;
+  align-items: center;
+  gap: clamp(16px, 2.2vw, 26px) !important;
+  border-radius: 16px;
+  min-width: 0;
+}
+.projects .project-visual {
+  min-width: 0;
+  min-height: 220px !important;
+  max-height: 290px;
+  height: 100%;
+  overflow: hidden;
+  border-radius: 12px;
+}
+.projects .project-visual .project-screenshot {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 220px;
+  max-height: 290px;
+  object-fit: cover;
+}
+.projects .project-info { min-width: 0; padding: 2px 0; }
+.projects .project-info h3 {
+  font-size: clamp(23px, 2.6vw, 34px) !important;
+  line-height: 1.12;
+  overflow-wrap: anywhere;
+  margin: 4px 0 7px;
+}
+.projects .project-label,
+.projects .project-info .project-label {
+  font-size: 10px;
+  line-height: 1.4;
+  letter-spacing: 1.3px;
+  margin-bottom: 6px;
+}
+.projects .project-tagline {
+  font-size: 14px !important;
+  line-height: 1.4;
+  margin-bottom: 10px !important;
+}
+.projects .project-description,
+.projects .project-info > p:not(.project-label):not(.project-tagline) {
+  font-size: 13px !important;
+  line-height: 1.55 !important;
+  margin-bottom: 13px !important;
+  overflow-wrap: break-word;
+}
+.projects .project-tech {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 10px 0 14px;
+}
+.projects .project-tech span {
+  font-size: 10px;
+  line-height: 1.2;
+  padding: 5px 8px;
+  border-radius: 20px;
+}
+.projects .project-buttons { display: flex; flex-wrap: wrap; gap: 8px; }
+.projects .project-buttons .btn {
+  min-height: 36px;
+  padding: 8px 12px;
+  font-size: 11px;
+}
+
+@media (min-width: 901px) {
+  .projects .project-card { min-height: 300px; }
+}
+@media (max-width: 900px) {
+  .hero-code-showcase .hero-container {
+    width: min(680px, calc(100% - 40px)) !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 8px !important;
+  }
+  .hero-code-showcase .hero-name { font-size: clamp(42px, 9vw, 62px) !important; }
+  .hero-code-showcase .hero-art.code-laptop-art { min-height: 0 !important; }
+  .projects .project-card { grid-template-columns: minmax(0, .95fr) minmax(0, 1.05fr) !important; }
+}
+@media (max-width: 600px) {
+  .hero-code-showcase .hero-container {
+    width: calc(100% - 32px) !important;
+    padding: 34px 0 30px !important;
+    gap: 2px !important;
+  }
+  .hero-code-showcase .hero-name {
+    font-size: clamp(39px, 11.5vw, 54px) !important;
+    line-height: .99 !important;
+    letter-spacing: -1.7px !important;
+  }
+  .hero-code-showcase .hero-text h2 { font-size: 16px !important; }
+  .hero-code-showcase .hero-description { font-size: 13px !important; line-height: 1.5 !important; }
+  .hero-code-showcase .hero-buttons { gap: 8px !important; }
+  .hero-code-showcase .hero-buttons .btn { width: auto !important; flex: 1 1 145px; min-height: 40px; padding: 9px 10px; font-size: 11px; }
+  .hero-code-showcase .hero-art.code-laptop-art { padding: 12px 0 28px !important; }
+  .hero-code-showcase .laptop-device { width: 94%; }
+  .hero-code-showcase .laptop-caption { font-size: 6px; letter-spacing: .7px; }
+
+  .projects .section-heading { width: calc(100% - 32px); }
+  .projects .project-card {
+    width: calc(100% - 32px);
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 13px !important;
+    padding: 13px !important;
+    margin-bottom: 16px !important;
+    border-radius: 13px;
+  }
+  .projects .project-visual {
+    min-height: 0 !important;
+    height: 165px;
+    max-height: 165px;
+  }
+  .projects .project-visual .project-screenshot {
+    min-height: 0;
+    height: 165px;
+    max-height: 165px;
+  }
+  .projects .project-info h3 { font-size: 23px !important; }
+  .projects .project-description,
+  .projects .project-info > p:not(.project-label):not(.project-tagline) {
+    font-size: 12px !important;
+    line-height: 1.5 !important;
+    margin-bottom: 10px !important;
+  }
+  .projects .project-buttons .btn { flex: 1 1 110px; justify-content: center; }
+}
