@@ -1962,3 +1962,70 @@ footer { border-top:1px solid #3b4048; }
   .tech-badge { width:48px; height:48px; border-radius:12px; font-size:18px; }
   .portrait-halo { top:7%; }
 }
+
+
+/* ===== FINAL RESPONSIVE HERO + DIRECT CV DOWNLOAD ===== */
+.hero-container {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr) !important;
+  align-items: center !important;
+  gap: clamp(24px, 4vw, 58px) !important;
+  width: min(90%, 1320px) !important;
+  margin-inline: auto !important;
+  padding: 56px 0 74px !important;
+}
+.hero-text { display: block !important; min-width: 0; text-align: left; }
+.hero-art { min-width: 0; min-height: 570px; align-self: stretch; }
+.portrait-frame {
+  width: min(100%, 510px) !important;
+  height: 560px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  transform: none !important;
+  overflow: hidden;
+}
+.hero-portrait {
+  display: block;
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: contain !important;
+  object-position: center bottom !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  filter: grayscale(1) contrast(1.05) brightness(1.02) !important;
+  mix-blend-mode: screen;
+}
+.hero-buttons { display: flex; flex-wrap: wrap; align-items: center; }
+.hero-buttons .btn { min-height: 50px; display: inline-flex; align-items: center; justify-content: center; gap: 10px; }
+
+@media (max-width: 900px) {
+  .hero-container {
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 12px !important;
+    padding: 58px 0 48px !important;
+  }
+  .hero-text { order: 1; text-align: center; }
+  .hero-art { order: 2; min-height: 470px !important; }
+  .hero-rule { margin-inline: auto !important; }
+  .hero-description { margin-inline: auto !important; }
+  .hero-buttons { justify-content: center !important; }
+  .portrait-frame { height: 470px !important; width: min(100%, 430px) !important; }
+  .portrait-halo { top: 4%; }
+}
+@media (max-width: 600px) {
+  .hero-container { width: 90% !important; padding: 42px 0 42px !important; }
+  .hero-text { display: block !important; }
+  .small-title { font-size: 13px !important; letter-spacing: 2px !important; }
+  .hero-name { font-size: clamp(48px, 14vw, 68px) !important; line-height: .96 !important; letter-spacing: -2px !important; }
+  .hero h2 { font-size: clamp(17px, 5vw, 21px) !important; line-height: 1.3; }
+  .hero-description { font-size: 15px !important; }
+  .hero-buttons { gap: 10px !important; }
+  .hero-buttons .btn { width: 100% !important; }
+  .hero-art { min-height: 400px !important; }
+  .portrait-frame { height: 400px !important; width: min(100%, 360px) !important; }
+  .tech-badge { width: 48px; height: 48px; font-size: 17px; }
+  .hero-note { margin-top: 20px; }
+}
